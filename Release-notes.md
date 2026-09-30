@@ -22,6 +22,8 @@ Short, newest first. The full list for each build is on its GitHub release.
   Survival add the 7 Kanto heals when the Johto League is beaten.
 
 **Fixed**
+- The app no longer freezes ("isn't responding") when the game's picture stalls, for example when it moves to the
+  other screen of a dual-screen handheld.
 - A new run starts from a clean in-game save, and loading a save state never changes your in-game save.
 - Coming back to a game opens it where you left off.
 - Catching tutorials no longer count as your encounter.
