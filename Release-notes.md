@@ -33,6 +33,6 @@ Short, newest first. The full list for each build is on its GitHub release.
 
 ## 1.0.0-rc30
 
-- NEW RUN takes about a second: the next run is made while you play.
+- NEW RUN is ready in seconds: the next run is made while you play.
 - The game saves itself every 3 minutes, and after a crash it opens where you were.
 - The game-over popup says what beat you, your badges and time, and your best run.
