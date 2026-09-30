@@ -23,7 +23,7 @@ tell them how to play. This is what KaizoCore does about each.
 - Every state load, Time Machine restore, battle retry, crash resume, File > Restart, kept in-game save and backup
   restore is written on the run's record, and the death card and the shared line say so.
 - A custom or edited settings file is labeled custom. A run that went without what its rules add says so ("50%
-  levels", "no PART 2", "no Smart AI"). A run built from a code says so, and a seed already played is pointed out.
+  levels" or "no PART 2"). A run built from a code says so, and a seed already played is pointed out.
 - Attempts count per settings file. A run replaced before it ended is filed as ended.
 
 ## Rules it applies for you
