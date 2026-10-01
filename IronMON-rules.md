@@ -1,6 +1,6 @@
 # How KaizoCore follows the IronMON rules
 
-This page describes 1.0.0-rc32, the next build, now in testing.
+This page describes 1.0.0-rc32, the current download.
 
 The IronMON dev team asked that the app not break the rules, not show players what they should not see, and not
 tell them how to play. This is what KaizoCore does about each.
@@ -12,6 +12,9 @@ tell them how to play. This is what KaizoCore does about each.
 - The randomizer log opens from the game-over screen only. The PC tracker also offers it mid-run behind a warning;
   KaizoCore does not.
 - The OBS stream shows no more than the phone, and its randomizer data waits until the run is over.
+- One addition, for the Favorites Clause: in a Kaizo IronMON run on a Game Boy Advance game, when the starters are
+  offered, the tracker names the ball that holds one of your favorites if your mode's official rules let you take
+  it. It never says what the other balls hold, so with no favorite there the pick stays blind.
 
 ## It does not coach
 - No tips or strategy lines. The line under each mode says what that mode's rules file says.
@@ -27,6 +30,8 @@ tell them how to play. This is what KaizoCore does about each.
 - Attempts count per settings file. A run replaced before it ended is filed as ended.
 
 ## Rules it applies for you
+- Favorites follow each mode's official limits: how many, which legendary, and the BST line (see
+  [Kaizo IronMON](Kaizo-IronMON#favorites)).
 - Gold, Silver and Crystal default to the pseudo-fluctuating growth patch the rules require for Crystal.
 - The game-over rule follows the mode on every console: Standard and Ultimate end when the whole party is down,
   Kaizo Doubles when either of the first two faints, the rest when the lead faints. You can change it.

@@ -1,12 +1,12 @@
 # KaizoCore
 
-KaizoCore plays Game Boy, Game Boy Advance and DS games on Android, and it is built for Pokémon: Kaizo IronMON
-with a tracker that follows the PC trackers, Nuzlockes with a ledger that keeps itself, ROM hacks you patch onto
+KaizoCore is an emulator for every Game Boy, Game Boy Advance and DS game you own, on Android. Pokémon games get
+extra tools on top: Kaizo IronMON with a tracker that follows the PC trackers, Nuzlockes with a ledger that keeps itself, ROM hacks you patch onto
 games you own, and plain play.
 
 KaizoCore contains no games. You add game files you own, and they stay on your phone.
 
-> These pages describe 1.0.0-rc32, the build in testing now. 1.0.0-rc31 is the current download.
+> These pages describe 1.0.0-rc32, the current download.
 
 ## Start here
 

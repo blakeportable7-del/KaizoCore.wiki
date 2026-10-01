@@ -29,7 +29,8 @@ clean copy the app warns you, and lets you play anyway.
 
 ## What the rules add, done for you
 
-- **Official 60% levels** (Emerald Kaizo, Survival and Super Kaizo; Gold, Silver and Crystal Kaizo and Survival):
+- **Official 60% levels** (Emerald Kaizo and every Emerald mode built on it; Gold, Silver and Crystal Kaizo and
+  Survival):
   trainer and wild levels go up 6% first, then the mode's 50%, as the official settings do.
 - **Second pass (PART 2)** (Red, Blue and Yellow): the second randomizer pass the Gen 1 rules add, which sets every
   Pokémon to Slow growth so nothing evolves into a legendary.
@@ -40,6 +41,29 @@ clean copy the app warns you, and lets you play anyway.
 The two switches are on for the bundled settings files. Turn one off and the run's record says that run went
 without it.
 
+## Favorites
+
+**Startup favorites**, on the Kaizo IronMON screen, are the Pokémon you may take from the lab instead of the
+random ball: 3 on Gen 1 to 3, 4 on Gen 4, 5 on Gen 5 and 9 on a Nat. Dex build, as the rules say. Under the boxes are
+your mode's own lines about favorites, and a warning for a legendary your mode does not allow. Every mode allows one
+legendary at most in your list.
+
+The tracker lists them until you have your first Pokémon. In a Kaizo IronMON run on a Game Boy Advance game it
+also names the ball that holds one, "FAVORITE! GENGAR IN THE LEFT BALL", when your mode's official rules let you
+take it:
+
+| Mode | A favorite you may take |
+|---|---|
+| Standard, Ultimate | any BST |
+| Kaizo, Kaizo Doubles, Chaos Kaizo, Survival Revival | under 600 BST |
+| Evo Kaizo | 600 BST and lower (a legendary under 600) |
+| Super Kaizo | under 600 BST, and no legendary |
+| Survival | under 580 BST, and no legendary |
+| Nat. Dex builds | up to 600 BST, and in Standard and Ultimate above 600 too unless it is a Strong Legendary or Mythical |
+
+It never says what the other balls hold, so with no favorite there the pick stays blind. IronMON Journey has no such
+line: you may take any starter there.
+
 ## Starting, continuing, and NEW RUN
 
 - **Start attempt N** makes a new run. **Continue attempt N** goes back to the one in progress.
@@ -49,8 +73,8 @@ without it.
   KaizoCore makes the next seed in the background, with the same game and settings, and NEW RUN only has to swap it
   in. It skips this when the phone is short on space or memory, and for a run built from a run code. The switch is
   **Get the next run ready in the background**, under New runs in Tracker Setup, and it is on by default.
-- A new run starts from a clean in-game save. A save with no Pokémon in it (the intro skip) is kept. Any other save
-  is set aside as a copy, never deleted.
+- A new run keeps your in-game save, in every game. Continue on the title screen opens it, so a save made in front
+  of the starters skips the intro on every attempt, and New Game is the clean start.
 
 ## The game-over popup
 

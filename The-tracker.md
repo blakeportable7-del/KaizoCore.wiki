@@ -18,6 +18,9 @@ works in every mode: a Kaizo IronMON run, a Nuzlocke, a ROM hack or a game from 
 
 ## What it shows
 
+- **Before your first Pokémon**: your favorites, the random ball picker in the lab, and in a Kaizo IronMON run on a
+  Game Boy Advance game the ball that holds a favorite your mode lets you take (see
+  [Kaizo IronMON](Kaizo-IronMON#favorites)).
 - **Your Pokémon**: one card for your lead, or the one in battle. HP, the level with the level it evolves at beside
   it ("Lv.25 (30)"), stats, ability and item. **Show team view** adds your whole team as a strip (Gen 1 to 3).
 - **The enemy**: its HP as a bar, the abilities and moves you have seen it use, and six stat marking boxes.
